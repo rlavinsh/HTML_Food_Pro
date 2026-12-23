@@ -4,12 +4,14 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Foodie's Hub</title>
+
     <style>
       html {
         scroll-behavior: smooth;
       }
     </style>
   </head>
+
   <body>
     <!-- Header Section -->
     <header>
@@ -19,6 +21,8 @@
       <nav>
         <a href="#home">Home</a> | <a href="#about">About Us</a> |
         <a href="#menu">Our Menu</a> |
+        <a href="#experience">Food Experience</a> |
+        <a href="#location">Our Location</a> |
         <a href="#contact">Contact Us</a>
       </nav>
     </header>
@@ -28,6 +32,7 @@
     <!-- Home Section -->
     <section id="home">
       <h2>Welcome to Our Restaurant</h2>
+
       <p>Enjoy delicious food with your family and friends at Foodie's Hub.</p>
 
       <img
@@ -130,6 +135,75 @@
 
     <hr />
 
+    <!-- Multimedia Section -->
+    <section id="experience">
+      <h2>Experience Foodie's Hub</h2>
+
+      <p>
+        Explore our restaurant, listen to our introduction and watch how we
+        prepare delicious food.
+      </p>
+
+      <!-- Restaurant Introduction Audio -->
+      <h3>Listen About Our Restaurant</h3>
+
+      <p>Listen to a short introduction about Foodie's Hub.</p>
+
+      <audio controls preload="metadata">
+        <source src="audio/restaurant-intro.mp3" type="audio/mpeg" />
+
+        <source src="audio/restaurant-intro.ogg" type="audio/ogg" />
+
+        Your browser does not support the audio element.
+      </audio>
+
+      <!-- Restaurant Ambience Audio -->
+      <h3>Restaurant Ambience</h3>
+
+      <p>Listen to our restaurant ambience.</p>
+
+      <audio controls loop>
+        <source src="audio/ambience.mp3" type="audio/mpeg" />
+
+        Your browser does not support the audio element.
+      </audio>
+
+      <hr />
+
+      <!-- Food Preparation Video -->
+      <h3>Watch Our Food Preparation</h3>
+
+      <p>Watch how our chefs prepare delicious food.</p>
+
+      <iframe
+        width="560"
+        height="315"
+        src="https://www.youtube.com/embed/8G2icQL-b4k"
+        title="Food Preparation Video"
+        allowfullscreen
+        loading="lazy"
+      >
+      </iframe>
+
+      <hr />
+
+      <!-- Restaurant Tour Video -->
+      <h3>Take a Tour of Our Restaurant</h3>
+
+      <p>Explore the environment of our restaurant.</p>
+
+      <iframe
+        width="560"
+        height="315"
+        src="https://www.youtube.com/embed/PbyL3JlpeDI"
+        title="Restaurant Tour Video"
+        allowfullscreen
+      >
+      </iframe>
+    </section>
+
+    <hr />
+
     <!-- Table Reservation Section -->
     <section>
       <h2>Book Your Table</h2>
@@ -161,6 +235,26 @@
 
     <hr />
 
+    <!-- Our Location Section -->
+    <section id="location">
+      <h2>Visit Our Restaurant</h2>
+
+      <p>Find our restaurant location on Google Maps.</p>
+
+      <!-- Google Maps Iframe -->
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3986.7454545227697!2d77.38880637531958!3d23.212099479041076!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x397c43232f8157ff%3A0xddf42227c9bf78e0!2sSagar%20Gaire!5e1!3m2!1sen!2sin!4v1797754853600!5m2!1sen!2sin"
+        width="600"
+        height="450"
+        style="border: 0"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"
+      ></iframe>
+    </section>
+
+    <hr />
+
     <!-- Contact Us Section -->
     <section id="contact">
       <h2>Contact Us</h2>
@@ -179,7 +273,11 @@
 
       <p>Phone: +91 9876543210</p>
 
-      <a href="https://maps.app.goo.gl/A5RVEBXcn2QPzSkB6" target="_blank">
+      <a
+        href="https://maps.app.goo.gl/A5RVEBXcn2QPzSkB6"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
         Find Us on Google Maps
       </a>
     </section>
